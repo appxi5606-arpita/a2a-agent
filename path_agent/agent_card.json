@@ -1,0 +1,27 @@
+{
+    "name": "Path Agent",
+    "description": "Analyses skill gaps between a user's current skills and job market requirements. Generates a personalised learning path and career recommendations.",
+    "url": "http://localhost:8002",
+    "version": "1.0.0",
+    "defaultInputModes": ["text"],
+    "defaultOutputModes": ["text"],
+    "capabilities": {
+        "streaming": false
+    },
+    "skills": [
+        {
+            "id": "skill_gap_analysis",
+            "name": "Skill Gap Analysis",
+            "description": "Takes job market research data and user's current skills, identifies gaps and returns a personalised learning path.",
+            "tags": ["skills", "career", "learning", "gap-analysis"],
+            "examples": [
+                "Analyse skill gaps for Data Scientist, I know Python and SQL",
+                "What skills am I missing for ML Engineer? I know Python and statistics",
+                "Create a learning path for Software Engineer role"
+            ]
+        }
+    ],
+    "authentication": {
+        "schemes": ["public"]
+    }
+}

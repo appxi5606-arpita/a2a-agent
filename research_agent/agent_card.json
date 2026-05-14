@@ -1,0 +1,28 @@
+{
+    "name": "Research Agent",
+    "description": "Researches the current job market for a given role. Returns salary ranges, top hiring companies, required skills, demand trends and hotspots.",
+    "url": "http://localhost:8001",
+    "version": "1.0.0",
+    "defaultInputModes": ["text"],
+    "defaultOutputModes": ["text"],
+    "capabilities": {
+        "streaming": false,
+        "pushNotifications": false
+    },
+    "skills": [
+        {
+            "id": "job_market_research",
+            "name": "Job Market Research",
+            "description": "Takes a job role as input and returns structured job market data including salaries, companies, skills and trends.",
+            "tags": ["research", "jobs", "market", "careers"],
+            "examples": [
+                "Research the job market for Data Scientist",
+                "What is the market like for ML Engineers?",
+                "Research Software Engineer job market"
+            ]
+        }
+    ],
+    "authentication": {
+        "schemes": ["public"]
+    }
+}

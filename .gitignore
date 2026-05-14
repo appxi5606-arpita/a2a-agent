@@ -1,0 +1,18 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+
+# Output
+output/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db

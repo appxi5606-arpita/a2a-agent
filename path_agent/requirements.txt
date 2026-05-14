@@ -1,0 +1,5 @@
+crewai
+a2a-sdk
+mcp
+python-dotenv
+httpx
